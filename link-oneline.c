@@ -1,4 +1,4 @@
-// transpiles brainfuck to c code
+// same as link.c, just removes all comments and formats as one line
 
 #include <stdio.h>
 #include <string.h>

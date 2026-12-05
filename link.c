@@ -1,4 +1,4 @@
-// transpiles brainfuck to c code
+// funtions like a #include in c, but like {filename.bf}, just copies and dumps the contents of that file into the output
 
 #include <stdio.h>
 
